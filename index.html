@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Угадай число</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark"> 
+
+  <header>
+    <h1>Мини-игра: Угадай число</h1>
+    <button id="themeToggle"> Светлая тема</button>
+  </header>
+
+  <main>
+    <section class="game-section">
+      <article class="game">
+        <h2>Правила игры</h2>
+        <p>Загадано число от 1 до 100. Введите свой вариант и попробуйте угадать!</p>
+
+        <input id="guess" type="number" placeholder="Ваш вариант">
+        <button id="checkBtn">Проверить</button>
+        <button id="newGameBtn" class="new">Новая игра</button>
+
+        <div class="progress-container">
+          <label for="progress">Близость к числу:</label>
+          <progress id="progress" value="0" max="100"></progress>
+        </div>
+
+        <p id="message"></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Браузерная игра «Угадай число»</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
